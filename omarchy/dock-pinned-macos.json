@@ -1,11 +1,11 @@
 {
   "version": 1,
   "settings": {
-    "iconSize": 40,
-    "magnification": 1.6,
-    "spacing": 6,
-    "opacity": 0.76,
-    "revealDelay": 0,
+    "iconSize": 29,
+    "magnification": 1.15,
+    "spacing": 4,
+    "opacity": 0.30000000000000004,
+    "revealDelay": 300,
     "hideDelay": 400,
     "windowScope": "all"
   },
@@ -14,7 +14,6 @@
   "pinned": [
     "Alacritty",
     "ghostty",
-    "org.gnome.Nautilus",
     "dev.zed.Zed",
     "chromium",
     "brave-browser",

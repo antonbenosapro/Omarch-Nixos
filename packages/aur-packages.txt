@@ -1,12 +1,15 @@
 ai.storyteller.cadcraft
 ai.storyteller.craft-anything
 ai.storyteller.deckcraft
+ai.storyteller.designcraft
 ai.storyteller.effectcraft
 ai.storyteller.figcraft
 ai.storyteller.filmcraft
 ai.storyteller.gridcraft
 ai.storyteller.lightcraft
 ai.storyteller.materialcraft
+ai.storyteller.pdfcraft
+ai.storyteller.photocraft
 ai.storyteller.soundcraft
 ai.storyteller.texturecraft
 ai.storyteller.vectorcraft
