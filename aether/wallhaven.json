@@ -4,6 +4,7 @@
   "order": "desc",
   "purity": "100",
   "purityControlsEnabled": true,
+  "resolutionExact": false,
   "resolutions": "1920x1080",
-  "sorting": "date_added"
+  "sorting": "relevance"
 }

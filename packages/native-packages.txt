@@ -16,6 +16,7 @@ btop
 chromium
 clang
 claude-code
+claude-desktop
 claws-mail
 cliamp
 crun
