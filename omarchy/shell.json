@@ -127,9 +127,9 @@
       "X",
       "YouTube",
       "ai.storyteller.effectcraft",
-      "ai.storyteller.wordcraft",
-      "ai.storyteller.gridcraft",
-      "teams"
+      "teams",
+      "Word",
+      "omarchy-agent-opencode"
     ]
   },
   "idle": {
