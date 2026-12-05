@@ -52,8 +52,8 @@
         ci = "commit";
         st = "status";
       };
-      credential."https://github.com".helper = "!/home/anton/.local/share/mise/shims/gh auth git-credential";
-      credential."https://gist.github.com".helper = "!/home/anton/.local/share/mise/shims/gh auth git-credential";
+      credential."https://github.com".helper = "!/usr/bin/gh auth git-credential";
+      credential."https://gist.github.com".helper = "!/usr/bin/gh auth git-credential";
     };
   };
 
