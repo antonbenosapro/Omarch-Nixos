@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "glassy",
     "id": "omarchy.bar",
     "layout": {
       "center": [],
