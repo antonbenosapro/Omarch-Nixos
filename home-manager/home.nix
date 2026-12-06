@@ -115,6 +115,7 @@
       # User paths and aliases
       export PATH="/home/anton/.local/bin:$PATH"
       export PATH="/home/anton/.opencode/bin:$PATH"
+      export PATH="/home/anton/.cargo/bin:$PATH"
       alias hx="helix"
       export COMP_KNOWN_HOSTS_WITH_HOSTFILE=
 
