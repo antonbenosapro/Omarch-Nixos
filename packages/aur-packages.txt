@@ -25,3 +25,4 @@ t4kcommon-debug
 tuxmath
 tuxmath-debug
 viber
+wps-office
