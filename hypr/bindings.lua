@@ -34,6 +34,11 @@ o.bind("SUPER + M", "Email (aerc)", "foot -T 'aerc - email' aerc")
 -- Floating Clock
 o.bind("SUPER + ALT + C", "Floating Clock", "/home/anton/.local/bin/floating-clock")
 
+-- Bring back windows minimized with SUPER + M, which wait in a hidden workspace.
+-- With no argument every minimized window returns; "restore-minimized youtube"
+-- brings back only matches on window class or title.
+o.bind("SUPER + ALT + M", "Restore minimized windows", "restore-minimized")
+
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
