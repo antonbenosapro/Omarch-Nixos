@@ -22,6 +22,7 @@ slicesquad
 slicesquad-debug
 t4kcommon
 t4kcommon-debug
+tradingview
 tuxmath
 tuxmath-debug
 viber

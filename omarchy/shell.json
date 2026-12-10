@@ -117,7 +117,7 @@
   ],
   "dock": {
     "autohide": true,
-    "background": "auto",
+    "background": "glassy",
     "pinned": [
       "folio",
       "chromium",
