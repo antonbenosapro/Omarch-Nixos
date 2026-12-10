@@ -1,0 +1,42 @@
+{
+  "version": 11,
+  "lanes": {
+    "0x0521@eDP-1": 1
+  },
+  "mode": "extend",
+  "enabled": [
+    "eDP-1"
+  ],
+  "singleTarget": "eDP-1",
+  "direction": "ltr",
+  "followFocus": true,
+  "graceMs": 0,
+  "keybindings": {},
+  "approvedReplacements": [],
+  "hideNative": true,
+  "hideDisplay": true,
+  "compactMode": "hover",
+  "showOpenApps": true,
+  "panelPosition": "bar-landscape",
+  "bars": {},
+  "wallpaper": {
+    "mode": "same",
+    "followTheme": true
+  },
+  "workspaceMode": "station",
+  "stationCount": 3,
+  "workspaceLayout": {
+    "repetitive": {},
+    "nonrepetitive": {}
+  },
+  "indicatorStyle": "number",
+  "colorMatch": {},
+  "mirrorSource": "",
+  "windows": {
+    "innerGap": 10,
+    "outerGap": 10,
+    "split": 50,
+    "rounding": 6,
+    "speed": 1.32
+  }
+}
