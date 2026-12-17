@@ -6,6 +6,9 @@
       "center": [],
       "centerBegin": [
         {
+          "id": "akshar.radio-atlas"
+        },
+        {
           "id": "omarchy.system-update"
         },
         {
@@ -51,15 +54,6 @@
         },
         {
           "id": "omarchy.menu"
-        },
-        {
-          "id": "omarchy.media"
-        },
-        {
-          "id": "akshar.radio-atlas"
-        },
-        {
-          "id": "omarchy.active-window"
         }
       ],
       "right": [
@@ -102,7 +96,18 @@
       ],
       "tray": []
     },
-    "position": "top"
+    "position": "top",
+    "monitors": {
+      "eDP-1": {
+        "enabled": true,
+        "position": "top",
+        "width": 100,
+        "height": 0,
+        "background": "transparent",
+        "style": "default",
+        "contentSize": 0
+      }
+    }
   },
   "cloneSourceRestores": [
     "anton.battery",

@@ -13,18 +13,28 @@
   "graceMs": 0,
   "keybindings": {},
   "approvedReplacements": [],
-  "hideNative": true,
+  "hideNative": false,
   "hideDisplay": true,
   "compactMode": "hover",
   "showOpenApps": true,
   "panelPosition": "bar-landscape",
-  "bars": {},
+  "bars": {
+    "eDP-1": {
+      "enabled": true,
+      "position": "top",
+      "width": 100,
+      "height": 0,
+      "background": "transparent",
+      "style": "default",
+      "contentSize": 0
+    }
+  },
   "wallpaper": {
     "mode": "same",
     "followTheme": true
   },
   "workspaceMode": "station",
-  "stationCount": 3,
+  "stationCount": 5,
   "workspaceLayout": {
     "repetitive": {},
     "nonrepetitive": {}
