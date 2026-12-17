@@ -64,12 +64,13 @@
       ],
       "right": [
         {
-          "hidden": [],
           "id": "omarchy.tray",
           "pinned": [
             "TelegramDesktop",
-            "indicator-timekpr"
-          ]
+            "indicator-timekpr",
+            "voxtype"
+          ],
+          "hidden": []
         },
         {
           "id": "omarchy.keyboard-layout"
