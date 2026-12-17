@@ -34,6 +34,9 @@ o.bind("SUPER + M", "Email (aerc)", "foot -T 'aerc - email' aerc")
 -- Floating Clock
 o.bind("SUPER + ALT + C", "Floating Clock", "/home/anton/.local/bin/floating-clock")
 
+-- YouTube Slim (compact floating player; loads links in the open window)
+o.bind("SUPER + ALT + Y", "YouTube Slim", "/home/anton/.local/bin/ytslim")
+
 -- Bring back windows minimized with SUPER + M, which wait in a hidden workspace.
 -- With no argument every minimized window returns; "restore-minimized youtube"
 -- brings back only matches on window class or title.

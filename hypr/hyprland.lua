@@ -54,3 +54,10 @@ o.window({ class = "^(org.gnome.clocks)$" }, {
   size = { 720, 540 },
 })
 
+-- YouTube Slim: compact floating video player
+o.window("^.+-127\\.0\\.0\\.1__.*$", {
+  tag = "-chromium-based-browser",
+  float = true,
+  size = { 960, 540 },
+})
+

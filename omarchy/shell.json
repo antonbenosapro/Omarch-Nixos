@@ -6,9 +6,6 @@
       "center": [],
       "centerBegin": [
         {
-          "id": "omarchy.active-window"
-        },
-        {
           "id": "omarchy.system-update"
         },
         {
@@ -60,6 +57,9 @@
         },
         {
           "id": "akshar.radio-atlas"
+        },
+        {
+          "id": "omarchy.active-window"
         }
       ],
       "right": [
